@@ -12,4 +12,4 @@
 
 If the crack doesn't open or gives an error, run it as administrator
 
-tags: serum 2, serum, download serum. download serum 2, serum download, serum 2 download, serum no key, serum unlock, serum 2 unlock, serum 2 unlocked, serum 2 no activate, download crack serum 2, serum crack, serum 2 crack download, serum crack download, serum vst download, serum vst, serum presets, serum for fl studio, xfer serum 2 download, xfer serum download, serum 2 no key, serum no activation, serum no activate, serum unlocked, xfer serum no key, xfer tools, xfer plugins, xfer vst
+tags: serum 2, serum, download serum. download serum 2, serum download, serum 2 download, serum no key, serum unlock, serum 2 unlock, serum 2 unlocked, serum 2 no activate, download crack serum 2, serum crack, serum 2 crack download, serum crack download, serum vst download, serum vst, serum presets, serum for fl studio, xfer serum 2 download, xfer serum download, serum 2 no key, serum no activation, serum no activate, serum unlocked, xfer serum no key, xfer tools, xfer plugins, xfer vst, xfer serum 2 torrent
